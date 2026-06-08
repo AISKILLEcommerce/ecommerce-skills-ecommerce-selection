@@ -1,0 +1,217 @@
+{
+  "generatedAt": "2026-06-08T13:26:11.724Z",
+  "market": "TikTok Shop UK",
+  "currency": "GBP",
+  "candidateCount": 4,
+  "summary": {
+    "launchNow": 1,
+    "validateWithSmallBatch": 1,
+    "watchlist": 1,
+    "reject": 1
+  },
+  "results": [
+    {
+      "name": "Silicone Bottle Brush Set",
+      "market": "TikTok Shop UK",
+      "currency": "GBP",
+      "category": "home-cleaning",
+      "score": 87.6,
+      "decision": "launch-now",
+      "economics": {
+        "sellPrice": 19.99,
+        "productCost": 4.2,
+        "shippingCost": 2.5,
+        "unitMargin": 13.29,
+        "marginPct": 66.5
+      },
+      "ratings": {
+        "problemSeverity": 4,
+        "demoPotential": 5,
+        "differentiation": 4,
+        "marketplaceFit": 4,
+        "repeatPurchase": 3,
+        "competitionLevel": 2,
+        "restrictionRisk": 1,
+        "fragility": 1,
+        "shippingRisk": 2,
+        "seasonality": 1,
+        "sourcingComplexity": 2
+      },
+      "dimensionScores": {
+        "economics": 5,
+        "problemSeverity": 4,
+        "demoPotential": 5,
+        "differentiation": 4,
+        "marketplaceFit": 4,
+        "repeatPurchase": 3,
+        "competitionHeadroom": 4,
+        "complianceHeadroom": 5,
+        "logisticsHeadroom": 4.5,
+        "seasonalityHeadroom": 5,
+        "sourcingEase": 4
+      },
+      "positives": [
+        "healthy margin at 66.5%",
+        "clear customer pain point",
+        "strong short-video demo potential",
+        "room for meaningful positioning",
+        "good marketplace fit"
+      ],
+      "watchouts": [],
+      "blockers": [],
+      "notes": "Works well for UGC demos and before-after cleaning hooks."
+    },
+    {
+      "name": "Magnetic Cable Label Kit",
+      "market": "TikTok Shop UK",
+      "currency": "GBP",
+      "category": "desk-organization",
+      "score": 78,
+      "decision": "validate-with-small-batch",
+      "economics": {
+        "sellPrice": 17.99,
+        "productCost": 3.6,
+        "shippingCost": 1.8,
+        "unitMargin": 12.59,
+        "marginPct": 70
+      },
+      "ratings": {
+        "problemSeverity": 3,
+        "demoPotential": 4,
+        "differentiation": 3,
+        "marketplaceFit": 4,
+        "repeatPurchase": 2,
+        "competitionLevel": 3,
+        "restrictionRisk": 1,
+        "fragility": 1,
+        "shippingRisk": 1,
+        "seasonality": 1,
+        "sourcingComplexity": 2
+      },
+      "dimensionScores": {
+        "economics": 5,
+        "problemSeverity": 3,
+        "demoPotential": 4,
+        "differentiation": 3,
+        "marketplaceFit": 4,
+        "repeatPurchase": 2,
+        "competitionHeadroom": 3,
+        "complianceHeadroom": 5,
+        "logisticsHeadroom": 5,
+        "seasonalityHeadroom": 5,
+        "sourcingEase": 4
+      },
+      "positives": [
+        "healthy margin at 70%",
+        "strong short-video demo potential",
+        "good marketplace fit"
+      ],
+      "watchouts": [],
+      "blockers": [],
+      "notes": "Good bundle potential, but the lane is moderately crowded."
+    },
+    {
+      "name": "Hair Growth Laser Comb",
+      "market": "TikTok Shop UK",
+      "currency": "GBP",
+      "category": "beauty-device",
+      "score": 67.6,
+      "decision": "reject",
+      "economics": {
+        "sellPrice": 79.99,
+        "productCost": 18,
+        "shippingCost": 6,
+        "unitMargin": 55.99,
+        "marginPct": 70
+      },
+      "ratings": {
+        "problemSeverity": 4,
+        "demoPotential": 4,
+        "differentiation": 3,
+        "marketplaceFit": 3,
+        "repeatPurchase": 2,
+        "competitionLevel": 3,
+        "restrictionRisk": 5,
+        "fragility": 2,
+        "shippingRisk": 2,
+        "seasonality": 1,
+        "sourcingComplexity": 3
+      },
+      "dimensionScores": {
+        "economics": 5,
+        "problemSeverity": 4,
+        "demoPotential": 4,
+        "differentiation": 3,
+        "marketplaceFit": 3,
+        "repeatPurchase": 2,
+        "competitionHeadroom": 3,
+        "complianceHeadroom": 1,
+        "logisticsHeadroom": 4,
+        "seasonalityHeadroom": 5,
+        "sourcingEase": 3
+      },
+      "positives": [
+        "healthy margin at 70%",
+        "clear customer pain point",
+        "strong short-video demo potential"
+      ],
+      "watchouts": [
+        "higher compliance or restriction risk"
+      ],
+      "blockers": [
+        "restriction risk is too high for a first-pass launch"
+      ],
+      "notes": "Potential claims risk makes it a bad first-wave launch candidate."
+    },
+    {
+      "name": "Ceramic Accent Lamp",
+      "market": "TikTok Shop UK",
+      "currency": "GBP",
+      "category": "home-decor",
+      "score": 52.4,
+      "decision": "watchlist",
+      "economics": {
+        "sellPrice": 39.99,
+        "productCost": 18,
+        "shippingCost": 6,
+        "unitMargin": 15.99,
+        "marginPct": 40
+      },
+      "ratings": {
+        "problemSeverity": 2,
+        "demoPotential": 3,
+        "differentiation": 2,
+        "marketplaceFit": 3,
+        "repeatPurchase": 1,
+        "competitionLevel": 4,
+        "restrictionRisk": 2,
+        "fragility": 4,
+        "shippingRisk": 4,
+        "seasonality": 2,
+        "sourcingComplexity": 3
+      },
+      "dimensionScores": {
+        "economics": 3,
+        "problemSeverity": 2,
+        "demoPotential": 3,
+        "differentiation": 2,
+        "marketplaceFit": 3,
+        "repeatPurchase": 1,
+        "competitionHeadroom": 2,
+        "complianceHeadroom": 4,
+        "logisticsHeadroom": 2,
+        "seasonalityHeadroom": 4,
+        "sourcingEase": 3
+      },
+      "positives": [
+        "Visually nice, but damage risk and margin pressure are real."
+      ],
+      "watchouts": [
+        "crowded competitive lane",
+        "shipping or fragility risk"
+      ],
+      "blockers": [],
+      "notes": "Visually nice, but damage risk and margin pressure are real."
+    }
+  ]
+}
