@@ -1,0 +1,42 @@
+{
+  "generatedAt": "2026-06-08T12:23:39.685Z",
+  "projectName": "ecommerce-skills-ecommerce-selection",
+  "publishMode": "independent-tool",
+  "classification": "independent-tool",
+  "category": "ecommerce-selection",
+  "source": {
+    "fullName": "nexscope-ai/eCommerce-Skills",
+    "htmlUrl": "https://github.com/nexscope-ai/eCommerce-Skills",
+    "owner": "nexscope-ai",
+    "repo": "eCommerce-Skills",
+    "license": {
+      "spdxId": "MIT",
+      "name": "MIT License",
+      "url": "https://api.github.com/licenses/mit"
+    },
+    "defaultBranch": "main",
+    "pushedAt": "2026-06-08T09:38:27Z",
+    "updatedAt": "2026-06-08T10:09:14Z"
+  },
+  "scores": {
+    "activityScore": 5,
+    "maturityScore": 1.5,
+    "dependencyComplexityScore": 3,
+    "licenseRiskScore": 5,
+    "adaptationPotentialScore": 4.5,
+    "totalScore": 19
+  },
+  "signals": {
+    "hasCi": false,
+    "hasTests": false,
+    "hasContributing": false,
+    "hasReadme": true,
+    "hasReleases": false,
+    "estimatedMajorDependencies": null
+  },
+  "artifactPlan": [
+    "README.md",
+    "CHANGELOG.md",
+    "RISK.md"
+  ]
+}
